@@ -29,8 +29,8 @@ A autenticação usa e-mail e senha. Cada conta tem um perfil definido pela equi
 
 | Conta de demonstração | Perfil no Firestore | O que experimentar |
 | --- | --- | --- |
-| Operador de etapa | `operador` | Cadastre um lote com quantidade inteira positiva, anote o código e abra a etiqueta. |
-| Qualidade | `qualidade` | Consulte o mesmo código, registre uma reprovação e confira o motivo no histórico. |
+| operador@gmail.com | `operador` | Cadastre um lote com quantidade inteira positiva, anote o código e abra a etiqueta. |
+| qualidade@gmail.com | `qualidade` | Consulte o mesmo código, registre uma reprovação e confira o motivo no histórico. |
 
 As credenciais das contas de demonstração são disponibilizadas pela equipe em canal privado.
 
