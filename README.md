@@ -15,7 +15,7 @@ Aplicativo Android para identificar lotes de fabricação e consultar o que acon
 
 **Exemplo de uso.** Ao cadastrar 120 unidades de uma peça, o operador recebe a etiqueta. Depois do corte, ele lê o QR Code, confirma o avanço e consulta o registro no histórico. Se a inspeção encontrar uma medida fora da tolerância, a Qualidade busca o código e registra a ocorrência. Ao consultar o lote, o operador passa a ver a reprovação e seu motivo.
 
-**Em desenvolvimento.** A validação de saltos, duplicidade e bloqueio de lotes reprovados faz parte do teste integrado. [Acompanhar no quadro do projeto](https://github.com/users/PedroVazN/projects/1)
+**Validação integrada.** O fluxo permite apenas a próxima etapa, evita registros duplicados e bloqueia avanços em lotes reprovados. Os testes e suas evidências estão registrados nas issues e PRs. [Acompanhar no quadro do projeto](https://github.com/users/PedroVazN/projects/1)
 
 ## Telas do aplicativo
 
@@ -77,6 +77,8 @@ Para usar uma instância própria do Firebase, registre o aplicativo Android com
 
 ## Documentação
 
+- [Apresentação em PDF](DOCS/Apresentacao.pdf)
+- [Guia de estudo do código](DOCS/Guia-Estudo-Codigo.pdf)
 - [Histórias de usuário e critérios de aceite](DOCS/backlog.md)
 - [Checklist de requisitos em Word](DOCS/Checklist-CORE.docx)
 - [Roteiro da apresentação](DOCS/roteiro.md)
